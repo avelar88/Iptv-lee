@@ -1,0 +1,4 @@
+#EXTM3U url-tvg="https://epg.tvnow.best/epg.xml"
+
+#EXTINF:-1 group-title="AUTO",Lista Global IPTV (1000+ canais)
+https://iptv-org.github.io/iptv/index.m3u
